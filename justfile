@@ -14,7 +14,7 @@ build-all:
     hugo --buildDrafts --buildFuture --minify
 
 clean:
-    rm -rf public
+    rm -rf public/ resources/
 
 update:
     nix flake update
