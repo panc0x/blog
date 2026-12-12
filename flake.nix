@@ -22,6 +22,7 @@
         pnpm
 
         libavif
+        libjxl
         just
         nixd
         nixfmt
