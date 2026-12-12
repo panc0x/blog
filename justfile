@@ -15,3 +15,6 @@ build-all:
 
 clean:
     rm -rf public
+
+update:
+    nix flake update
