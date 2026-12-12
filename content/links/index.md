@@ -47,3 +47,6 @@ fast-time-of-day
 
 It's still OK to enjoy programming
 : https://chriskiehl.com/article/it-is-still-ok-to-enjoy-programming
+
+CSS get HTML attr
+: https://floofy.tech/@mynotaurus/117661895274566489
