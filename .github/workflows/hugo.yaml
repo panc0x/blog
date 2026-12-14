@@ -61,13 +61,17 @@ jobs:
           cache: pnpm
           cache-dependency-path: themes/paper-lite/pnpm-lock.yaml
 
-      - name: Install RSS dependencies
+      - name: Install scripts dependencies
         working-directory: themes/paper-lite
-        run: pnpm install --frozen-lockfile --filter paper-lite-rss
+        run: pnpm install --frozen-lockfile --filter paper-lite-scripts
 
       - name: Generate blogroll data
         working-directory: themes/paper-lite
-        run: pnpm --filter paper-lite-rss feed
+        run: pnpm --filter paper-lite-scripts feed
+
+      - name: Generate hitokoto data
+        working-directory: themes/paper-lite
+        run: pnpm --filter paper-lite-scripts hitokoto
 
       - name: Build Hugo
         env:
